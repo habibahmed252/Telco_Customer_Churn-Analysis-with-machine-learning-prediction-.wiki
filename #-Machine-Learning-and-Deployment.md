@@ -82,7 +82,7 @@ Add a screenshot of the Streamlit application here.
 |---|---|
 | Live Application | [Open the Streamlit App](https://txdtvfy3auggwjzd8g5iqb.streamlit.app/) |
 | Source Code | [View the GitHub Repository](https://github.com/habibahmed252/Telco_Customer_Churn-Analysis-with-machine-learning-prediction-.git) |
-| Full Project Walkthrough | [Watch the video](https://youtu.be/hEOp7bYCT58?si=PBtX-epLhgzQ49gl) |
+| Full Project Walkthrough | [Watch the video](https://youtu.be/CguUTpJv0KQ?si=GODAch5CEnWETh9b) |
 
 ## How to Run Locally
 
