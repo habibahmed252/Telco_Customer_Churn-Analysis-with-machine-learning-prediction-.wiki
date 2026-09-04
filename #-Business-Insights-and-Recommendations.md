@@ -5,6 +5,19 @@ The analysis identifies several customer segments with elevated churn risk.
 
 The main risk factors are associated with contract flexibility, customer lifecycle stage, internet service type, additional service adoption, and customer accessibility.
 
+## Detailed Project Report
+
+For a complete explanation of the project, a detailed report was created covering the full analytical process, from data preparation and exploratory analysis to dashboard development, business insights, recommendations, and machine learning prediction.
+
+| Item | Details |
+|---|---|
+| **Report** | Detailed Telco Customer Churn Analysis Report |
+| **Includes** | Data Cleaning, EDA, Power BI Dashboard, Insights, Recommendations, and Machine Learning |
+| **Format** | PDF |
+| **View Report** | [Open the Detailed Project Report](https://drive.google.com/file/d/1w0y3K5d2GJn-sPVjbPfr8zZrpaRfukMT/view?usp=drivesdk) |
+
+The report serves as the complete documentation of the project and provides additional details about the findings and proposed business actions.
+
 ## Key Churn Drivers
 
 | Priority | Driver | Evidence |
