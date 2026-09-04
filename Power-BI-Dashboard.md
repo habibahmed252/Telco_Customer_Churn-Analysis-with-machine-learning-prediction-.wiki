@@ -1,4 +1,4 @@
-# Power BI Dashboard
+***# Power BI Dashboard
 
 ## Overview
 
@@ -99,6 +99,7 @@ It combines customer demographics, contract information, service usage, payment 
 **Screenshot:** Add the Churn Risk Analysis image here.
 
 **Key insight:** The highest churn risk is concentrated among month-to-month customers, new customers, Fiber Optic users, and customers without Digital Security.
+**_[Dashboard Demo](https://youtu.be/hEOp7bYCT58?si=tv7Wq_r6OEEnf0ts)_**
 <img width="657" height="376" alt="home page" src="https://github.com/user-attachments/assets/205c3ed3-a7ce-4ea6-8aa2-ffd2f41fd0d4" />
 <img width="1231" height="693" alt="Overview" src="https://github.com/user-attachments/assets/6216825f-af27-470f-8f71-b454662d9d7f" />
 <img width="1234" height="693" alt="Customer analysis" src="https://github.com/user-attachments/assets/51cf21ef-f925-43f2-88f8-030b8056674e" />
