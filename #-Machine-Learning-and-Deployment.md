@@ -74,7 +74,11 @@ The machine learning model is deployed through a Streamlit application.
 
 ### Application Screenshot
 
-Add a screenshot of the Streamlit application here.
+<img width="1858" height="1063" alt="04 09 2026_22 47 36_REC" src="https://github.com/user-attachments/assets/81fdbc05-243f-4883-8749-53b499caf7ae" />
+<img width="1866" height="1057" alt="04 09 2026_22 48 25_REC" src="https://github.com/user-attachments/assets/879c2c10-b496-4d97-85b5-844b13e8adc6" />
+<img width="1834" height="990" alt="04 09 2026_22 48 51_REC" src="https://github.com/user-attachments/assets/12be5e95-b68e-4407-9aab-04ec661e3354" />
+<img width="1257" height="832" alt="04 09 2026_22 58 08_REC" src="https://github.com/user-attachments/assets/ed1697a2-6b53-4c09-8bfa-a3ebe54b124d" />
+
 
 ## Deployment Resources
 
