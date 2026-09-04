@@ -74,7 +74,6 @@ The data preparation stage was performed using Python.
 |---|---:|---:|
 | Senior Citizens | 1,090 | 41.68% |
 | Non-Senior Citizens | 
-<img width="1506" height="770" alt="04 09 2026_19 46 31_REC" src="https://github.com/user-attachments/assets/1c9997a9-1e28-43e5-ba1a-0e209b5cf0fc" />
 5,953 | 23.61% |
 
 Dependents show a negligible difference in churn:
@@ -130,6 +129,7 @@ rable.
 - Senior Citizens show higher churn.
 - Digital Security is associated with lower churn.
 - Payment and billing behavior show different churn patterns.
+<img width="1506" height="770" alt="04 09 2026_19 46 31_REC" src="https://github.com/user-attachments/assets/1c9997a9-1e28-43e5-ba1a-0e209b5cf0fc" />
 <img width="1732" height="774" alt="04 09 2026_19 45 44_REC" src="https://github.com/user-attachments/assets/6e489872-95fe-4a2b-92a8-056eedb65c27" />
 <img width="1698" height="682" alt="04 09 2026_19 45 25_REC" src="https://github.com/user-attachments/assets/c0ab8635-1a23-45c0-b633-21b68835a94a" />
 <img width="1614" height="670" alt="04 09 2026_19 47 03_REC" src="https://github.com/user-attachments/assets/b798e552-76b0-4e58-a190-e11ab7b1bd6c" />
