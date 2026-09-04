@@ -38,6 +38,8 @@ The data preparation stage was performed using Python.
 |---|---:|---:|
 | Month-to-month | 55.02% | 42.71% |
 | One year | 20.91% | 11.27% |
+<img width="1698" height="682" alt="04 09 2026_19 45 25_REC" src="https://github.com/user-attachments/assets/c0ab8635-1a23-45c0-b633-21b68835a94a" />
+
 | Two year | 24.07% | Approximately 5%–7% |
 
 **Key insight:** Month-to-month customers represent the largest customer segment and have the highest churn rate.
@@ -57,6 +59,8 @@ The data preparation stage was performed using Python.
 | Customer Segment | Customer Count | Churn Rate |
 |---|---:|---:|
 | New Customers | 2,186 | 47.40% |
+<img width="1732" height="774" alt="04 09 2026_19 45 44_REC" src="https://github.com/user-attachments/assets/6e489872-95fe-4a2b-92a8-056eedb65c27" />
+
 | Early Customers | 1,024 | 28.70% |
 | Growing Customers | 832 | 21.60% |
 | Established Customers | 762 | 19.00% |
@@ -70,7 +74,9 @@ The data preparation stage was performed using Python.
 | Segment | Customer Count | Churn Rate |
 |---|---:|---:|
 | Senior Citizens | 1,090 | 41.68% |
-| Non-Senior Citizens | 5,953 | 23.61% |
+| Non-Senior Citizens | 
+<img width="1506" height="770" alt="04 09 2026_19 46 31_REC" src="https://github.com/user-attachments/assets/1c9997a9-1e28-43e5-ba1a-0e209b5cf0fc" />
+5,953 | 23.61% |
 
 Dependents show a negligible difference in churn:
 
@@ -83,6 +89,8 @@ Dependents show a negligible difference in churn:
 
 | Digital Security Status | Churn Rate |
 |---|---:|
+<img width="1614" height="670" alt="04 09 2026_19 47 03_REC" src="https://github.com/user-attachments/assets/b798e552-76b0-4e58-a190-e11ab7b1bd6c" />
+
 | Without Security | 41.80% |
 | With Security | 14.60% |
 
@@ -94,11 +102,14 @@ Digital Security is associated with a substantially lower churn rate.
 |---|---:|
 | Paperless Billing | 40.78% |
 | Printed Billing | 59.22% |
+<img width="1171" height="738" alt="04 09 2026_19 47 21_REC" src="https://github.com/user-attachments/assets/245d9ca1-abc8-476f-bd64-1619fbc25fe5" />
 
 | Payment Method | Observed Churn Pattern |
 |---|---|
 | Mailed Check | Higher churn |
-| Electronic Check | Moderate churn |
+| Electronic Check | Moderate
+<img width="1330" height="990" alt="04 09 2026_19 47 39_REC" src="https://github.com/user-attachments/assets/90b5c58f-6ba8-4a8b-a9ec-db3320eedc2d" />
+ churn |
 | Bank Transfer | Moderate churn |
 | Credit Card (Automatic) | Lower churn |
 
@@ -114,10 +125,14 @@ The strong relationship between Tenure and Total Charges suggests potential mult
 ## EDA Summary
 
 - Short-term contracts are associated with higher churn.
-- New customers are particularly vulnerable.
+- New customers are particularly vulne
+<img width="1012" height="966" alt="04 09 2026_19 48 02_REC" src="https://github.com/user-attachments/assets/9147fc48-4d75-4a46-a32a-ec6d7a8a30ea" />
+rable.
 - Fiber Optic customers represent a major retention opportunity.
 - Senior Citizens show higher churn.
 - Digital Security is associated with lower churn.
 - Payment and billing behavior show different churn patterns.
 <img width="1866" height="814" alt="04 09 2026_19 44 19_REC" src="https://github.com/user-attachments/assets/f81275d1-80bd-488e-b2d5-fa8d255c7d98" />
 <img width="1910" height="696" alt="04 09 2026_19 44 49_REC" src="https://github.com/user-attachments/assets/796fe45d-de58-40fa-85ba-5d4e978de3c8" />
+<img width="1182" height="966" alt="04 09 2026_19 48 20_REC" src="https://github.com/user-attachments/assets/1fabe212-30fd-4512-a2f7-61c55713b8f2" />
+<img width="1634" height="816" alt="04 09 2026_19 48 36_REC" src="https://github.com/user-attachments/assets/6fe0315e-e2a0-4718-b8c1-6ed87bc4ec51" />
