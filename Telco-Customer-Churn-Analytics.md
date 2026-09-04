@@ -59,7 +59,6 @@ The data preparation stage was performed using Python.
 | Customer Segment | Customer Count | Churn Rate |
 |---|---:|---:|
 | New Customers | 2,186 | 47.40% |
-<img width="1732" height="774" alt="04 09 2026_19 45 44_REC" src="https://github.com/user-attachments/assets/6e489872-95fe-4a2b-92a8-056eedb65c27" />
 
 | Early Customers | 1,024 | 28.70% |
 | Growing Customers | 832 | 21.60% |
@@ -131,6 +130,7 @@ rable.
 - Senior Citizens show higher churn.
 - Digital Security is associated with lower churn.
 - Payment and billing behavior show different churn patterns.
+<img width="1732" height="774" alt="04 09 2026_19 45 44_REC" src="https://github.com/user-attachments/assets/6e489872-95fe-4a2b-92a8-056eedb65c27" />
 <img width="1698" height="682" alt="04 09 2026_19 45 25_REC" src="https://github.com/user-attachments/assets/c0ab8635-1a23-45c0-b633-21b68835a94a" />
 <img width="1614" height="670" alt="04 09 2026_19 47 03_REC" src="https://github.com/user-attachments/assets/b798e552-76b0-4e58-a190-e11ab7b1bd6c" />
 <img width="1171" height="738" alt="04 09 2026_19 47 21_REC" src="https://github.com/user-attachments/assets/245d9ca1-abc8-476f-bd64-1619fbc25fe5" />
